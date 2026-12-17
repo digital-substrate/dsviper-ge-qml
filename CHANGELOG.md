@@ -27,6 +27,10 @@ runtime version (declared as a dependency in `requirements.txt`).
   database, and every document they leave behind is compared with a recording made
   from the 1.2 code.
 
+### Fixed
+- The commit-program model formats a row the first time the view shows it, instead of every opcode
+  at open and at each state change (dsviper-components-qml).
+
 ## [1.2.0] - 2026-06-17
 
 First standalone release of the Graph Editor (QML port).
